@@ -1,0 +1,11 @@
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\bin\Debug\net8.0\OfferAndDemand.Domain.deps.json
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\bin\Debug\net8.0\OfferAndDemand.Domain.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\bin\Debug\net8.0\OfferAndDemand.Domain.pdb
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\OfferAndDemand.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\OfferAndDemand.Domain.AssemblyInfoInputs.cache
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\OfferAndDemand.Domain.AssemblyInfo.cs
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\OfferAndDemand.Domain.csproj.CoreCompileInputs.cache
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\OfferAndDemand.Domain.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\refint\OfferAndDemand.Domain.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\OfferAndDemand.Domain.pdb
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Domain\obj\Debug\net8.0\ref\OfferAndDemand.Domain.dll

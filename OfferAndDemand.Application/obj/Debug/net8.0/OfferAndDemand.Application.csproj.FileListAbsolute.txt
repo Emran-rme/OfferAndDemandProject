@@ -1,0 +1,15 @@
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\bin\Debug\net8.0\OfferAndDemand.Application.deps.json
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\bin\Debug\net8.0\OfferAndDemand.Application.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\bin\Debug\net8.0\OfferAndDemand.Application.pdb
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\bin\Debug\net8.0\OfferAndDemand.Domain.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\bin\Debug\net8.0\OfferAndDemand.Domain.pdb
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.csproj.AssemblyReference.cache
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.AssemblyInfoInputs.cache
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.AssemblyInfo.cs
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.csproj.CoreCompileInputs.cache
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAnd.00A03779.Up2Date
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\refint\OfferAndDemand.Application.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\OfferAndDemand.Application.pdb
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Application\obj\Debug\net8.0\ref\OfferAndDemand.Application.dll
