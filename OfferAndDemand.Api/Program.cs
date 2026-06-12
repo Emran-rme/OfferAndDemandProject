@@ -10,12 +10,14 @@ using OfferAndDemand.Application.Interfaces.Categories;
 using OfferAndDemand.Application.Interfaces.Demand;
 using OfferAndDemand.Application.Interfaces.Products;
 using OfferAndDemand.Application.Interfaces.SupplierRequest;
+using OfferAndDemand.Application.Interfaces.Warehouse;
 using OfferAndDemand.Application.Services;
 using OfferAndDemand.Application.Services.Admin;
 using OfferAndDemand.Application.Services.Categories;
 using OfferAndDemand.Application.Services.Demand;
 using OfferAndDemand.Application.Services.Products;
 using OfferAndDemand.Application.Services.Supplier;
+using OfferAndDemand.Application.Services.Warehouse;
 using OfferAndDemand.Infrastructure.Persistence;
 using OfferAndDemand.Infrastructure.Repositories;
 using OfferAndDemand.Infrastructure.Repositories.Admin;
@@ -23,6 +25,7 @@ using OfferAndDemand.Infrastructure.Repositories.Categories;
 using OfferAndDemand.Infrastructure.Repositories.Demand;
 using OfferAndDemand.Infrastructure.Repositories.Products;
 using OfferAndDemand.Infrastructure.Repositories.SupplierRequest;
+using OfferAndDemand.Infrastructure.Repositories.Warehouses;
 using OfferAndDemand.Infrastructure.Security;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -44,6 +47,7 @@ builder.Services.AddScoped<IDemandRequestRepository, DemandRequestRepository>();
 builder.Services.AddScoped<ISupplierRequestRepository, SupplierRequestRepository>();
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
 builder.Services.AddScoped<IAdminRepository, AdminRepository>();
+builder.Services.AddScoped<IWarehouseRepository, WarehouseRepository>();
 
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IJwtTokenGenerator, JwtTokenGenerator>();
@@ -54,6 +58,7 @@ builder.Services.AddScoped<IDemandRequestService, DemandRequestService>();
 builder.Services.AddScoped<IProductService, ProductService>();
 builder.Services.AddScoped<ISupplierRequestService, SupplierRequestService>();
 builder.Services.AddScoped<IAdminService, AdminService>();
+builder.Services.AddScoped<IWarehouseService, WarehouseService>();
 
 
 

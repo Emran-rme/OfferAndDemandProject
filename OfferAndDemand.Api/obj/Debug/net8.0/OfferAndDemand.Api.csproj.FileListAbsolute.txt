@@ -151,3 +151,4 @@ D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Api\obj\Debu
 D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Api\obj\Debug\net8.0\OfferAndDemand.Api.pdb
 D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Api\obj\Debug\net8.0\OfferAndDemand.Api.genruntimeconfig.cache
 D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Api\obj\Debug\net8.0\ref\OfferAndDemand.Api.dll
+D:\Dev-File\AspProject\OfferAndDemand\OfferAndDemand\OfferAndDemand.Api\obj\Debug\net8.0\OfferAndDemand.Api.sourcelink.json
